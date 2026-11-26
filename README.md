@@ -112,5 +112,8 @@ Do not try to tune what the kernel already controls (like ZRAM) with a module.
 Legal notes
 This repository is a personal log. It is not affiliated with Xiaomi, Google, OpenAI, Anthropic, Microsoft or any tool mentioned above. Respect your local laws and the terms of the services you use.
 
+I went to a repair shop and asked for the price of rooting. The guy said: 'It voids the warranty and you'll burn the phone.' A few days later, I unlocked the bootloader, rooted it without a PC, achieved Strong Integrity, and the phone is running better than ever. The only thing that actually burned was the shopkeeper's outdated knowledge."
+
 License
 Released under CC BY 4.0.
+
