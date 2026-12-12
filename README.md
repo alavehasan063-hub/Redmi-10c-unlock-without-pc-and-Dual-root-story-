@@ -119,7 +119,7 @@ I went to a repair shop and asked for the price of rooting. The guy said: 'It vo
 
 GitHub page link for Mi Unlock mobile
 
-https://github.com/offici51 /MiTool
+https://share.google/v2yV90XyAb4ozqrnE
 
 Unlocking the bootloader without a computer
 
