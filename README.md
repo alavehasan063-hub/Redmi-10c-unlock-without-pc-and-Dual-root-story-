@@ -123,8 +123,14 @@ https://share.google/v2yV90XyAb4ozqrnE
 
 Unlocking the bootloader without a computer
 
+and
 
-Special thanks to offici5l for" developing MiTool, which made PC-less bootloader unlocking possible
+Link to Mi Tool Mobile - flash your phone without a computer.
+
+https://github.com/MiForge/MiTool
+
+
+Special thanks for mi unlock and mi tool " developers , which made PC-less bootloader unlocking possible
 
 License
 Released under CC BY 4.0.
