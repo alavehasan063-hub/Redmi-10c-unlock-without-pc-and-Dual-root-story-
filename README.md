@@ -114,6 +114,18 @@ This repository is a personal log. It is not affiliated with Xiaomi, Google, Ope
 
 I went to a repair shop and asked for the price of rooting. The guy said: 'It voids the warranty and you'll burn the phone.' A few days later, I unlocked the bootloader, rooted it without a PC, achieved Strong Integrity, and the phone is running better than ever. The only thing that actually burned was the shopkeeper's outdated knowledge."
 
+
+
+
+GitHub page link for Mi Unlock mobile
+
+https://github.com/offici51 /MiTool
+
+Unlocking the bootloader without a computer
+
+
+Special thanks to offici5l for" developing MiTool, which made PC-less bootloader unlocking possible
+
 License
 Released under CC BY 4.0.
 
