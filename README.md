@@ -117,15 +117,15 @@ I went to a repair shop and asked for the price of rooting. The guy said: 'It vo
 
 
 
-GitHub page link for Mi Unlock mobile
+GitHub page link for Mi flash mobile
 
-https://share.google/v2yV90XyAb4ozqrnE
+https://github.com/MiForge/miflash
 
-Unlocking the bootloader without a computer
+flash without a computer
 
 and
 
-Link to Mi Tool Mobile - flash your phone without a computer.
+Link to Mi Tool Mobile - flash and unlock your phone without a computer.
 
 https://github.com/MiForge/MiTool
 
