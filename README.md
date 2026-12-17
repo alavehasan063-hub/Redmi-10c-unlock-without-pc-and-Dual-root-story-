@@ -132,6 +132,130 @@ https://github.com/MiForge/MiTool
 
 Special thanks for mi unlock and mi tool " developers , which made PC-less bootloader unlocking possible
 
+
+
+
+
+
+Here is the English translation:
+
+During my research, I learned more things about my phone.
+
+1-
+According to my research (digging through the phone’s memory and examining the ROM’s GPT, Rawprogram, patch, and Firehose files), my phone’s storage is divided into 6 LUNs.
+
+I examined the structure of the LUNs.
+
+LUN / Unit 0
+Partitions:
+persist
+misc
+countrycode
+keystore
+frp
+minidump
+cust
+super
+metadata
+rescue
+userdata
+
+Unit 1
+xbl_a
+xbl_config_a
+last_parti
+PrimaryGPT and BackupGPT
+
+Unit 2
+xbl_b
+xbl_config_b
+last_parti
+PrimaryGPT and BackupGPT
+
+Unit 3
+cdt
+ddr
+ALIGN_TO_128K_1
+last_parti
+two GPTs
+
+Unit 4
+Important partitions:
+rpm_a and rpm_b
+tz_a and tz_b
+abl_a and abl_b
+boot_a and boot_b
+vendor_boot_a and vendor_boot_b
+modem_a and modem_b
+vbmeta_a and vbmeta_b
+dtbo_a and dtbo_b
+devinfo
+
+Unit 5
+modemst1
+modemst2
+fsg
+fsc
+last_parti
+two GPTs
+
+The structure of the EDL flash files is as follows:
+
+patch0.xml
+
+patch1.xml
+
+patch2.xml
+
+patch3.xml
+
+patch4.xml
+
+patch5.xml
+
+prog_firehose_ddr.elf
+
+prog_firehose_lite.elf
+
+rawprogram0.xml
+
+rawprogram1.xml
+
+rawprogram2.xml
+
+rawprogram3.xml
+
+rawprogram4.xml
+
+rawprogram5.xml
+
+Now GPT:
+
+It has 6 backup versions:
+
+GPT-backup 0.bin
+to
+GPT-backup 5.bin
+
+It has 6 “both” versions:
+
+GPT-both 0.bin
+to
+GPT-both 5.bin
+
+It also has 6 main versions:
+
+GPT-main 0.bin
+to
+GPT-main 5.bin
+
+2-
+I checked my zram, which was 4 GB, and it compresses app data at a ratio of 3.5.
+
+And RAM is divided into 4 KB pages, and app data is spread across them.
+
+For example, an app’s data may be in pages 4, 22, 45, 66, 100.
+
 License
 Released under CC BY 4.0.
 
