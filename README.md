@@ -136,9 +136,6 @@ Special thanks for mi unlock and mi tool " developers , which made PC-less bootl
 
 
 
-
-Here is the English translation:
-
 During my research, I learned more things about my phone.
 
 1-
