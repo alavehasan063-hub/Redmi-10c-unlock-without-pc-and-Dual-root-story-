@@ -267,6 +267,8 @@ It also has built-in bootloop protection that disables itself after three consec
 
 I installed it alongside Magisk, and it is stable.
 
+You need to install its ZIP in the Magisk modules section or via recovery.
+
 LinkAURA :
 https://github.com/DEV-ICE-SOFTWARE-TECHNOLOGIES/AURA/releases
 License
