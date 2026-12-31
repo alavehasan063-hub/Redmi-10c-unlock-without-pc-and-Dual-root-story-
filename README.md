@@ -274,6 +274,8 @@ https://github.com/DEV-ICE-SOFTWARE-TECHNOLOGIES/AURA/releases
 
 What is AURA's own root method?
 
+After flashing the ZIP, you can select the option to change the root manager.
+
 This program patches the ramdisk and creates a small kernel module, and it can load kernel modules.
 In the ZIP file, there were three files for Android 14 to 16 kernels.
 It may not be compatible with other Android versions.
