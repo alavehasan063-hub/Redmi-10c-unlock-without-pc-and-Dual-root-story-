@@ -267,7 +267,8 @@ It also has built-in bootloop protection that disables itself after three consec
 
 I installed it alongside Magisk, and it is stable.
 
-Link: [AURA](https://github.com/DEV-ICE-SOFTWARE-TECHNOLOGIES/AURA/releases)
+LinkAURA :
+https://github.com/DEV-ICE-SOFTWARE-TECHNOLOGIES/AURA/releases
 License
 Released under CC BY 4.0.
 
