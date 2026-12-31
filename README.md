@@ -79,6 +79,11 @@ However, AURA, introduced at the end of the text, loads root in the kernel and d
 
 Warning: AURA is a new project and may be incompatible with your phone, but fortunately its built-in bootloop protection disables it in case of a bootloop.
 
+
+If you need multi-user root or are looking for easy and hassle-free root (without searching for KPM and a meta-module), install Magisk or its forks such as Magisk Alpha.
+
+Note: Kitsune Mask is no longer updated. If you need good hiding, try Kitsune Mask Next.
+
 Backups and recovery plan
 Stored on a USB drive and Google Drive:
 
