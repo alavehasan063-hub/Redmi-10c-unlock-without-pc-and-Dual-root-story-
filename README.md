@@ -272,6 +272,8 @@ You need to install its ZIP in the root manager app modules section or via recov
 LinkAURA :
 https://github.com/DEV-ICE-SOFTWARE-TECHNOLOGIES/AURA/releases
 
+What is AURA's own root method?
+
 This program patches the ramdisk and creates a small kernel module, and it can load kernel modules.
 In the ZIP file, there were three files for Android 14 to 16 kernels.
 It may not be compatible with other Android versions.
@@ -283,6 +285,13 @@ After installing the ZIP, an app named AURA is installed.
 However, after entering it, Android becomes inaccessible and the status bar and navigation bar are not shown.
 
 A shortcut has been placed at the top of the screen to exit.
+
+Warning: The app has a section called "root" that sends a verification SMS to enter it.
+
+If you confirm, your root manager app disappears from the launcher and is controlled inside this app.
+
+I found no evidence that anyone has updated their root manager from inside AURA.
+You may no longer be able to update your root manager.
 
 License
 Released under CC BY 4.0.
