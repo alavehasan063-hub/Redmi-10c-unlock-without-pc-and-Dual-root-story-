@@ -24,7 +24,30 @@ A/B partition layout, UFS storage
 Second phone used instead of a PC: Samsung Galaxy A12
 Termux with Ubuntu 26.04 installed for command-line work
 Tools used
-| Purpose | Tool | |---|---| | Bootloader unlock | Mi Unlock (Mi Tools) running on a phone | | Fastboot/ADB from phone to phone | Bugjaeger | | Root | Magisk, Kitsune Mask (tested), APatch, KernelSU (used earlier) | | Module framework | LSPosed | | Root hiding | Shamiko, Tricky Store | | Recovery | OrangeFox | | Privileged APIs | Shizuku, App Ops, Dhizuku, Owndroid, Brevent | | Tweaks | Cemiuiler, Languager | | Kernel tuning | Franco Kernel Manager | | Root check | Root Checker | | Utilities | Shortcut Maker, Activity Launcher, a fake-location app |
+| Purpose | Tool | |---|---| 
+
+| Bootloader unlock | Mi Unlock 
+(Mi Tools) |running on a phone | 
+
+| Fastboot/ADB from phone to phone  Bugjaeger | 
+
+| Root | Magisk, Kitsune Mask (tested), APatch, KernelSU (used earlier) | 
+
+| Module framework | LSPosed |
+
+| Root hiding | Shamiko, Tricky Store  , Falcon integrity fix , Yurikey manager , Play Integrity fork , Integrity box| 
+
+| Recovery | OrangeFox |
+
+| Privileged APIs | Shizuku, App Ops, Dhizuku, Owndroid, Brevent | 
+
+| Tweaks | Cemiuiler, Languager | 
+
+| Kernel tuning | Franco Kernel Manager | 
+
+| Root check | Root Checker |
+
+| Utilities | Shortcut Maker, Activity Launcher, a fake-location app |
 
 Unlock and root process
 Unlocked the bootloader with Mi Unlock from the phone (no PC).
@@ -43,7 +66,9 @@ Note: The modules use their own keybox, and if it is detected by Google, it gets
 
 
 Final root layout
-| Slot | Root | Extras | |---|---|---| | A | APatch (stock kernel) | LSPosed, OrangeFox | | B | Magisk | LSPosed, OrangeFox |
+| Slot | Root | Extras | |---|---|---| | A | APatch (stock kernel) | LSPosed, OrangeFox |
+
+| B | Magisk | LSPosed, OrangeFox |
 
 Keeping two different roots on two slots acts as a lab: I can compare them and fall back to the other one if something breaks.
 
@@ -70,7 +95,15 @@ GPU: up to 1150 MHz
 I also tried all governors on performance for a 5-minute benchmark, then returned to defaults. Results were decent.
 
 Root manager comparison
-| Manager | Notes | |---|---| | Magisk | Largest community, most modules, the reference choice | | Kitsune Mask | Good hiding, plus a useful allowlist (whitelist) mode; tested as a temporary boot | | APatch | Good hiding, but it only gives root to the main user | | KernelSU | Less appealing in my use; kernel/driver compatibility issues and it only grants root access to user 0.|
+| Manager | Notes | |---|---|
+
+| Magisk | Largest community, most modules, the reference choice | 
+
+| Kitsune Mask | Good hiding, plus a useful allowlist (whitelist) mode; tested as a temporary boot | 
+
+| APatch | Good hiding, but it only gives root to the main user | 
+
+| KernelSU | Less appealing in my use; kernel/driver compatibility issues and it only grants root access to user 0.|
 
 
 And Apatch/KernelSU because it lacks built-in Zygisk, it requires Zygisk Next or ReZygisk to run Magisk modules.
@@ -133,7 +166,15 @@ After these steps the services worked normally on my phone. All I changed were p
 Important notes: - These methods are not guaranteed. A service update or a stricter policy can block them again. - Using spoofing to access a service may violate its terms of use, and local laws may also apply. Check these before copying anything here. - This section documents my setup for educational purposes only.
 
 Problems and fixes
-| Problem | Cause | Fix | |---|---|---| | Phone became slow, RAM filled faster | A ZRAM module conflicted with the kernel; ZRAM was locked at 200 MB and could not be changed manually (it had been 4 GB) | Disable the module, reboot, then delete it. ZRAM is configured by the kernel | | All modules disabled at boot | Bootloop Protector reacted to a new faulty (framework patcher) module | Re-enabled modules except the faulty one, then removed it | | KernelSU manager rejected the kernel | Old driver in custom kernels | Stock kernel + APatch | | Dhizuku setup | Dhizuku wants no extra accounts and only one user; I had Google and Xiaomi accounts and other users | Tried Owndroid to bypass it; it failed with "multiple users active". Then I shared management from Dhizuku to Owndroid, but the direction reversed: Dhizuku received the access |
+| Problem | Cause | Fix | |---|---|---|
+
+| Phone became slow, RAM filled faster | A ZRAM module conflicted with the kernel; ZRAM was locked at 200 MB and could not be changed manually (it had been 4 GB) | Disable the module, reboot, then delete it. ZRAM is configured by the kernel |
+
+| All modules disabled at boot | Bootloop Protector reacted to a new faulty (framework patcher) module | Re-enabled modules except the faulty one, then removed it |
+
+| KernelSU manager rejected the kernel | Old driver in custom kernels | Stock kernel + APatch | 
+
+| Dhizuku setup | Dhizuku wants no extra accounts and only one user; I had Google and Xiaomi accounts and other users | Tried Owndroid to bypass it; it failed with "multiple users active". Then I shared management from Dhizuku to Owndroid, but the direction reversed: Dhizuku received the access |
 
 Tips
 Back up before every kernel, module or ROM change.
