@@ -64,7 +64,7 @@ ZRAM: only the LZO algorithm
 Frequency scaling starts at 300 MHz
 Little cluster (cores 0-3): up to 1900 MHz
 Big cluster (cores 4-7): up to 2400 MHz
-GPU: up to 1950 MHz
+GPU: up to 1150 MHz
 I also tried all governors on performance for a 5-minute benchmark, then returned to defaults. Results were decent.
 
 Root manager comparison
