@@ -267,10 +267,23 @@ It also has built-in bootloop protection that disables itself after three consec
 
 I installed it alongside Magisk, and it is stable.
 
-You need to install its ZIP in the Magisk modules section or via recovery.
+You need to install its ZIP in the root manager app modules section or via recovery.
 
 LinkAURA :
 https://github.com/DEV-ICE-SOFTWARE-TECHNOLOGIES/AURA/releases
+
+This program patches the ramdisk and creates a small kernel module, and it can load kernel modules.
+In the ZIP file, there were three files for Android 14 to 16 kernels.
+It may not be compatible with other Android versions.
+
+But because it does not touch the kernel, SELinux remains in Enforcing mode and root is more hidden.
+
+After installing the ZIP, an app named AURA is installed.
+
+However, after entering it, Android becomes inaccessible and the status bar and navigation bar are not shown.
+
+A shortcut has been placed at the top of the screen to exit.
+
 License
 Released under CC BY 4.0.
 
