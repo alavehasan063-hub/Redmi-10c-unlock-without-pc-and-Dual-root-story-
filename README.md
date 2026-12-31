@@ -288,7 +288,7 @@ However, after entering it, Android becomes inaccessible and the status bar and 
 
 A shortcut has been placed at the top of the screen to exit.
 
-Warning: The app has a section called "root" that sends a verification SMS to enter it.
+Warning: If you have installed this app alongside another root manager. The app has a section called "root" that sends a verification SMS to enter it.
 
 If you confirm, your root manager app disappears from the launcher and is controlled inside this app.
 
