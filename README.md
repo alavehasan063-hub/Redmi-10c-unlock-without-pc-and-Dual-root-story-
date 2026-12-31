@@ -83,7 +83,7 @@ KPM also exists, but it differs for different kernel and Android versions.
 Important warning: an incompatible KPM and meta-module may cause a bootloop.
 So before testing, take a backup copy of the boot.img that APatch or KernelSU has patched.
 
-This is the biggest weakness of kernel-based root.
+This (Requires KPM and a meta-module.)is the biggest weakness of kernel-based root.
 
 However, AURA, introduced at the end of the text, loads root in the kernel and does not require a meta-module or KPM.
 
