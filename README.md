@@ -68,7 +68,16 @@ GPU: up to 1950 MHz
 I also tried all governors on performance for a 5-minute benchmark, then returned to defaults. Results were decent.
 
 Root manager comparison
-| Manager | Notes | |---|---| | Magisk | Largest community, most modules, the reference choice | | Kitsune Mask | Good hiding, plus a useful allowlist (whitelist) mode; tested as a temporary boot | | APatch | Good hiding, but it only gives root to the main user | | KernelSU | Less appealing in my use; kernel/driver compatibility issues |
+| Manager | Notes | |---|---| | Magisk | Largest community, most modules, the reference choice | | Kitsune Mask | Good hiding, plus a useful allowlist (whitelist) mode; tested as a temporary boot | | APatch | Good hiding, but it only gives root to the main user | | KernelSU | Less appealing in my use; kernel/driver compatibility issues and it only grants root access to user 0.|
+
+
+Important note: KernelSU and its forks and APatch require KPM and a meta-module, but their creators have not provided a reliable source, and the user has to find them on miscellaneous sites.
+
+This is the biggest weakness of kernel-based root.
+
+However, AURA, introduced at the end of the text, loads root in the kernel and does not require a meta-module or KPM.
+
+Warning: AURA is a new project and may be incompatible with your phone, but fortunately its built-in bootloop protection disables it in case of a bootloop.
 
 Backups and recovery plan
 Stored on a USB drive and Google Drive:
