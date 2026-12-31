@@ -32,7 +32,12 @@ Used the Galaxy A12 with Bugjaeger as the fastboot host and flashed a Magisk-pat
 Flashed a custom recovery (OrangeFox).
 From inside the recovery, flashed a second boot slot patched with APatch.
 Installed Root Checker to verify, then root-hiding modules (Shamiko, Tricky Store).
-Flashing one phone from another worked like gene transfer between bacteria: one device passes the "DNA" to the other.
+Finding a keybox for Tricky Store was difficult.
+I turned it off and used Flacon Integrity Fix. It was possible to update the device fingerprint and keybox from inside it.
+But later, Google blocked the keybox update site, and the module’s built-in keybox update section was removed. It was no longer as effective as before, so I removed it.
+I tried the combination of Tricky Store + Play Integrity Fork + Yurikey Manager. Some people had previously managed to pass Play Integrity with them.
+But I got three red ticks 🤣
+Then I removed them and installed Integrity Box, and now I have three green ticks.
 
 Final root layout
 | Slot | Root | Extras | |---|---|---| | A | APatch (stock kernel) | LSPosed, OrangeFox | | B | Magisk | LSPosed, OrangeFox |
