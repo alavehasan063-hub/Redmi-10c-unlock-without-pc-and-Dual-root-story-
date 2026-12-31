@@ -71,7 +71,17 @@ Root manager comparison
 | Manager | Notes | |---|---| | Magisk | Largest community, most modules, the reference choice | | Kitsune Mask | Good hiding, plus a useful allowlist (whitelist) mode; tested as a temporary boot | | APatch | Good hiding, but it only gives root to the main user | | KernelSU | Less appealing in my use; kernel/driver compatibility issues and it only grants root access to user 0.|
 
 
+And Apatch/KernelSU because it lacks built-in Zygisk, it requires Zygisk Next or ReZygisk to run Magisk modules.
+
 Important note: KernelSU and its forks and APatch require KPM and a meta-module, but their creators have not provided a reliable source, and the user has to find them on miscellaneous sites.
+
+I have the Hybrid Mount module in APatch.
+
+But I don't recommend necessarily installing it, because there are several types of meta-modules that differ from each other, and depending on your needs you should choose one.
+KPM also exists, but it differs for different kernel and Android versions.
+
+Important warning: an incompatible KPM and meta-module may cause a bootloop.
+So before testing, take a backup copy of the boot.img that APatch or KernelSU has patched.
 
 This is the biggest weakness of kernel-based root.
 
