@@ -39,6 +39,8 @@ I tried the combination of Tricky Store + Play Integrity Fork + Yurikey Manager.
 But I got three red ticks 🤣
 Then I removed them and installed Integrity Box, and now I have three green ticks.
 
+Note: The modules use their own keybox, and if it is detected by Google, it gets blocked and must be updated from inside the module.
+
 
 Final root layout
 | Slot | Root | Extras | |---|---|---| | A | APatch (stock kernel) | LSPosed, OrangeFox | | B | Magisk | LSPosed, OrangeFox |
@@ -319,6 +321,8 @@ If you confirm, your root manager app disappears from the launcher and is contro
 
 I found no evidence that anyone has updated their root manager from inside AURA.
 You may no longer be able to update your root manager.
+
+Warning: This app is installed as an auxiliary root manager, and has not been tested on its own (as the primary root) on Android 13.
 
 License
 Released under CC BY 4.0.
