@@ -39,6 +39,7 @@ I tried the combination of Tricky Store + Play Integrity Fork + Yurikey Manager.
 But I got three red ticks 🤣
 Then I removed them and installed Integrity Box, and now I have three green ticks.
 
+
 Final root layout
 | Slot | Root | Extras | |---|---|---| | A | APatch (stock kernel) | LSPosed, OrangeFox | | B | Magisk | LSPosed, OrangeFox |
 
