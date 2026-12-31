@@ -259,6 +259,15 @@ And RAM is divided into 4 KB pages, and app data is spread across them.
 
 For example, an app’s data may be in pages 4, 22, 45, 66, 100.
 
+
+I heard about AURA.
+It is a root manager compatible with Magisk and its forks, APatch, and KernelSU and its forks, and can be installed alongside them.
+By selecting the "Keep Current Root" option during installation, it is installed as an auxiliary root manager while preserving the current root.
+It also has built-in bootloop protection that disables itself after three consecutive bootloops, so installing it does not pose a serious risk.
+
+I installed it alongside Magisk, and it is stable.
+
+Link: [AURA](https://github.com/DEV-ICE-SOFTWARE-TECHNOLOGIES/AURA/releases)
 License
 Released under CC BY 4.0.
 
