@@ -362,6 +362,8 @@ If you confirm, your root manager app disappears from the launcher and is contro
 
 I found no evidence that anyone has updated their root manager from inside AURA.
 You may no longer be able to update your root manager.
+But the other parts of it are fine.
+Just be careful with the root part.
 
 Warning: This app is installed as an auxiliary root manager, and has not been tested on its own (as the primary root) on Android 13.
 
