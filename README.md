@@ -205,6 +205,8 @@ https://github.com/MiForge/MiTool
 
 Special thanks for mi unlock and mi tool " developers , which made PC-less bootloader unlocking possible
 
+(They can also be used without Ubuntu.)
+
 
 
 
